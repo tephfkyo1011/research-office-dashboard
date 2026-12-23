@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v47'; // 🟢 อัปเดตเป็น v46 เพื่อบังคับเคลียร์แคชเก่า
+const CACHE_VERSION = 'v48'; // 🟢 อัปเดตเป็น v48 เพื่อบังคับเคลียร์แคชเก่า
 const STATIC_CACHE = `kyogi-static-${CACHE_VERSION}`;
 const DYNAMIC_CACHE = `kyogi-dynamic-${CACHE_VERSION}`;
 const OFFLINE_URL = './offline.html';
